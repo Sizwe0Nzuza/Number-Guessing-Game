@@ -1,0 +1,22 @@
+Number Guessing Game
+By Sizwe Nzuza
+
+This Number Guessing Game is a simple mini-game developed entirely using Java where the computer selects a number (ranging from 1 to 100) and the player (you) must try to guess it.
+
+This is a beginner Java project I developed which helped reinforce my knowledge on some basic concepts, such as;
+•	Variables
+•	Loops
+•	Conditional statements 
+•	User input handling
+How to run the game:
+1)	Copy this repository to your local machine
+2)	Open the project in any IDE that supports Java (this game was developed using Netbeans, but IntelliJ IDEA or VS Code should work) 
+3)	Compile and run
+Requirements:
+•	Java JDK 8 or higher
+•	Java-compatible IDE or terminal
+
+This project was developed for educational purposes and is freely available for use and modification. Message me on LinkedIn (link below) and let me know how many attempts it took and any possible ways this mini-game could be improved.
+Thank you for playing!!
+  
+(https://www.linkedin.com/in/sizwe-nzuza-0056842b7/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BLKqitp%2FkTdGNIMmvnSNJUw%3D%3D)
